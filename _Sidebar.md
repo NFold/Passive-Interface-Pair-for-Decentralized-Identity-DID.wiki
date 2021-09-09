@@ -1,0 +1,1 @@
+reader includes DNA Validation Method. 
