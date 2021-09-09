@@ -1,1 +1,1 @@
-reader includes DNA Validation Method. 
+**Reader** includes DNA Validation Method incorporating 3rd party field sequencer. 
