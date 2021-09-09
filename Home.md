@@ -20,3 +20,7 @@ The Passive Interface is paired with a unique DNA validation method, which is th
 These two components, work together, to validate a user, and then provide access to connect to the blockchain, in remote or rural areas, where there may be little or no internet service. It is not intended to replace biometric identifier solutions, but merely to offer an alternative solution as the user-base of Cardano expands.
 
 The Passive Interface/DNA validation pair provides a safe and secure DID which minimizes the exploitation of online ID validation schemes which can be used for other surveillance interests and violation of privacy, which is of great concern to indigenous communities and is becoming an expanding concern for the broader population. These online biometric methods are often seen as prohibitive when considering engaging on blockchain.
+
+White Paper, describing the project:
+
+**[**Trusting the Trustless:** Extending Sovereignty through a Passive Interface.  ](https://drive.google.com/file/d/1n9KN5dY3XXFmbjf9XKte93s8JAworKnC/view?usp=drivesdk).  
