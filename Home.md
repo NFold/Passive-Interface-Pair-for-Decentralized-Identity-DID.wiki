@@ -15,11 +15,12 @@ If on blockchain transactions are immutable, (have an indelible persistence):
 **An Object, such as a Passive Interface becomes a parallel trace of immutable history.**
 
 **The Reader**
-The Passive Interface is paired with a unique DNA validation method, which is the Reader of the information stored within it. .
+
+The **Passive Interface** is paired with a **Reader**, which uses a unique DNA validation method.
 
 These two components, work together, to validate a user, and then provide access to connect to the blockchain, in remote or rural areas, where there may be little or no internet service. It is not intended to replace biometric identifier solutions, but merely to offer an alternative solution as the user-base of Cardano expands.
 
-The Passive Interface/DNA validation pair provides a safe and secure DID which minimizes the exploitation of online ID validation schemes which can be used for other surveillance interests and violation of privacy, which is of great concern to indigenous communities and is becoming an expanding concern for the broader population. These online biometric methods are often seen as prohibitive when considering engaging on blockchain.
+The Passive Interface/DNA validation pair provides a safe and secure DID which minimizes the exploitation of online ID validation schemes which can be used for other surveillance interests and violation of privacy, which is of great concern to indigenous communities and is becoming of increasing concern for the broader population. These online biometric methods are often seen as prohibitive when considering engaging on blockchain.
 
 White Paper, describing the project:
 
