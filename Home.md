@@ -1,3 +1,5 @@
+![](https://nfold.net/wp-content/uploads/2021/09/C32DDDC3-A9EB-49C0-8E09-E267A3919B1C.png)
+
 **A Paired Device:** The Passive Interface and Reader
 
 The Passive Interface and Reader comprise a unique method to validate the identity of a sovereign individual, resulting in the creation of a DID, (Decentralized Identity). This DID, or proof of identity allows the individual to securely connect to the Cardano Blockchain and perform transactions. These transactions are of multiple types, including web3 transactions.
