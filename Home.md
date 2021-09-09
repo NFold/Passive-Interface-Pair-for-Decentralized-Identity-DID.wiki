@@ -1,6 +1,6 @@
 ![](https://nfold.net/wp-content/uploads/2021/09/C32DDDC3-A9EB-49C0-8E09-E267A3919B1C.png)
 
-This project was initiated for Project Catalyst, an incubator of sorts, for the Cardano Blockchain project began by Charles Hoskinson. It was submitted as a proposal for Fund 6, in August 2021. It is currently (today is 9/9/2021) in the assessment phase, but will enter the voting state in a couple weeks. Please consider learning more about the Cardano blockchain. it is much more than just about finance. It is about creating a new economy and governance structure, from the people, for the people. 
+This project was initiated for Project Catalyst, an incubator of sorts, for the Cardano Blockchain project began by Charles Hoskinson. It was submitted as a proposal for Fund 6, in August 2021. It is currently (today is 9/9/2021) in the assessment phase, but will enter the voting phase in a couple weeks. Please consider learning more about the Cardano blockchain. it is much more than just about finance. It is about creating a new economy and governance structure, from the people, for the people. 
 Link to my project on ideascale. You will need to sign up or sign in to Ideascale to view it:
 [Fund 6 Proposal: A Passive Interface Pair for Decentralized Identity (DID).](https://cardano.ideascale.com/a/dtd/Passive-Interface-with-DNA-DID/369053-48088)
 
@@ -8,7 +8,7 @@ Link to my project on ideascale. You will need to sign up or sign in to Ideascal
 
 The Passive Interface and Reader comprise a unique method to validate the identity of a sovereign individual, resulting in the creation of a DID, (Decentralized Identity). This DID, or proof of identity allows the individual to securely connect to the Cardano Blockchain and perform transactions. These transactions are of multiple types, including web3 transactions.
 
-It is available in remote or rural areas, where there may be little or no internet service. It is not intended to replace biometric DID solutions, but merely offers an alternative that may be useful as the user-base of Cardano expands. It also provides a basis for empirical research to considering what we may gain by shifting our focus away from legacy screen-based methods of interface.
+It is available in remote or rural areas, where there may be little or no internet service. It is not intended to replace biometric DID solutions, but merely offers an alternative that may be useful as the user-base of Cardano expands. It also provides a basis for empirical research to consider what we may gain by shifting our focus away from legacy screen-based methods of interface.
 
 **The Passive Interface**
 
