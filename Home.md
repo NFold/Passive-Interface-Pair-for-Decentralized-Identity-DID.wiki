@@ -14,7 +14,7 @@ If on blockchain transactions are immutable, (have an indelible persistence):
 
 **An Object, such as a Passive Interface becomes a parallel trace of immutable history.**
 
-**The Reader **
+**The Reader**
 The Passive Interface is paired with a unique DNA validation method, which is the Reader of the information stored within it. .
 
 These two components, work together, to validate a user, and then provide access to connect to the blockchain, in remote or rural areas, where there may be little or no internet service. It is not intended to replace biometric identifier solutions, but merely to offer an alternative solution as the user-base of Cardano expands.
