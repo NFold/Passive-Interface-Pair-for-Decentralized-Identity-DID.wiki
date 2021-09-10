@@ -15,6 +15,8 @@ It is available in remote or rural areas, where there may be little or no intern
 
 The Passive Interface in this iteration, can be defined as a tactile physical object that contains no active electronic circuitry to function. It can be worn or held, and is in possession of the User. It does not require the use of a cell phone or other networked connection.
 
+![Passive Interface Place Holder and Mammoth Hut](https://nfold.net/wp-content/uploads/2021/09/A3B3B12B-212F-40AA-B39D-890DEF0A7C43.jpeg)
+
 For those familiar with blockchain, it is in a sense like a hardware wallet, which stores information needed to perform transactions. Only it is not an active device. It can not be altered through environmental changes. It has no batteries. It is not useful for the perpetrator if stolen. There is no seed phrase. It only has purpose for the owner of it—the physical human being, and it fits within their cultural system of reference—It is not meaningless to those who created and possess it. It is not designed to be disposable. It is like a fossil. Over time, its meaning has persistence.
 
 If on blockchain transactions are immutable, (have an indelible persistence):
