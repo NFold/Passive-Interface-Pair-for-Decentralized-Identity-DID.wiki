@@ -1,6 +1,6 @@
 ![](https://nfold.net/wp-content/uploads/2021/09/C32DDDC3-A9EB-49C0-8E09-E267A3919B1C.png)
 
-_This project was initiated for Project Catalyst, an incubator of sorts, for the Cardano Blockchain project began by mathematician and co-founder of Ethereum Blockchain, Charles Hoskinson. It was submitted as a proposal for Fund 6, in August 2021. It is currently (today is 9/9/2021) in the assessment phase, but will enter the voting phase in a couple weeks. Please consider learning more about the Cardano blockchain. It is much more than just about finance. It is about creating a new economy and governance structure, from the people, for the people. _
+This project was initiated for Project Catalyst, an incubator of sorts, for the Cardano Blockchain project began by mathematician and co-founder of Ethereum Blockchain, Charles Hoskinson. It was submitted as a proposal for Fund 6, in August 2021. It is currently (today is 9/9/2021) in the assessment phase, but will enter the voting phase in a couple weeks. Please consider learning more about the Cardano blockchain. It is much more than just about finance. It is about creating a new economy and governance structure, by the people, for the people. _
 
 Link to my project on ideascale. You will need to sign up or sign in to Ideascale to view it:
 [Fund 6 Proposal: A Passive Interface Pair for Decentralized Identity (DID).](https://cardano.ideascale.com/a/dtd/Passive-Interface-with-DNA-DID/369053-48088)
