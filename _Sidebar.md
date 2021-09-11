@@ -1,9 +1,11 @@
+## **Considering Interoperability** when there is a transliteration of materials. 
+[Link to page 2. ](https://github.com/NFold/Passive-Interface-Pair-for-Decentraiized-Identity-DID/wiki/Comparing-Interoperability-when-there-is-a--transliteration-of-material-forms.) 
+![Laws of Form ](https://nfold.net/wp-content/uploads/2021/09/BB92F741-8DD2-4679-8264-F7DBCB2194DE.jpeg)
+
+
 ## **Reader** includes DNA Validation Method incorporating 3rd party field sequencer. 
 
 Images of Field Genome Sequencing.
 
 ![](https://nfold.net/wp-content/uploads/2021/09/5B9FB5BB-B81E-4FD7-885B-AD8EC748DD3F.jpeg)
-
-## **Considering Interoperability** when there is a transliteration of materials. 
-[Link to page 2. ](https://github.com/NFold/Passive-Interface-Pair-for-Decentraiized-Identity-DID/wiki/Comparing-Interoperability-when-there-is-a--transliteration-of-material-forms.) 
 
