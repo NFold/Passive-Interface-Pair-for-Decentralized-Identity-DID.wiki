@@ -35,4 +35,4 @@ The Passive Interface/DNA validation pair provides a safe and secure DID which m
 
 White Paper, describing the project:
 
-[**Trusting the Trustless:** Extending Sovereignty through a Passive Interface.  ](https://https://documentcloud.adobe.com/link/track?uri=urn:aaid:scds:US:7fc342a1-1a3b-4450-86c6-c6cea154bf9b).  
+[White Paper: **Trusting the Trustless:** Extending Sovereignty through a Passive Interface.](https://documentcloud.adobe.com/link/track?uri=urn:aaid:scds:US:39942eba-7d5d-4825-9c94-e226b6c086f6)
