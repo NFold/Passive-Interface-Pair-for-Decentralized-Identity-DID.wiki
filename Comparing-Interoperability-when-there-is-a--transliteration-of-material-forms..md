@@ -25,3 +25,10 @@ Also, I wanted to respond to your comment on my process as being a kind of “im
 I am not equating my project with his of course!! But I do think the process of problem solving included a similar ideation process that we would not refer to as “imagineering”. If one engages in structuring a scaffolding of complex knowledge mechanisms so that the problem at hand crosses disciplinary boundaries, it can be solved using similar processes, as Wiles used, (if you analyze his process, as presented in the documentary). It uses **structured, informed intuition**, as he used. If we called that “imagineering”, it might be misunderstood by he and his peers. It is a common misunderstanding when looking at ideation processes in the humanities from outside the discipline. But I think much common ground can be found and can benefit all those engaged in interdisciplinary problem solving. we learn from each other.
 
 Much Gratitude
+
+—updated 9/11/21-10:56 PM
+
+I listened to this conversation again, and realized the thoughtful comment on Lambda Calculus, was offered as a possible solution to provide a kind of logical transition, between the data in the Stone, and the computing device. I missed this elegant part of the thought. But recognize its beauty now, and will think more on it. 
+
+Much Gratitude. 
+
