@@ -28,7 +28,7 @@ Much Gratitude
 
 —updated 9/11/21-10:56 PM
 
-I listened to this conversation again, and realized the thoughtful comment on Lambda Calculus, was offered as a possible solution to provide a kind of logical transition, between the data in the Stone, and the computing device. I missed this elegant part of the thought. But recognize its beauty now, and will think more on it. 
+I listened to this conversation again, and realized the thoughtful comment on Lambda Calculus, was offered as a possible solution to provide a kind of logical transition, between the data in the Stone, and the language of the computing device. I missed this elegant part of the thought. But recognize its beauty now, and will think more on it. 
 
 Much Gratitude. 
 
