@@ -5,7 +5,8 @@ _This project was initiated for Project Catalyst, an incubator of sorts, for the
 Link to my project on ideascale. You will need to sign up or sign in to Ideascale to view it:
 [Fund 6 Proposal: A Passive Interface Pair for Decentralized Identity (DID).](https://cardano.ideascale.com/a/dtd/Passive-Interface-with-DNA-DID/369053-48088)
 
-### **A Paired Device:** The Passive Interface and Reader
+
+**A Paired Device:** The Passive Interface and Reader
 
 The Passive Interface and Reader comprise a unique method to validate the identity of a sovereign individual, resulting in the creation of a DID, (Decentralized Identity). This DID, or proof of identity allows the individual to securely connect to the Cardano Blockchain and perform transactions. These transactions are of multiple types, including web3 transactions.
 
