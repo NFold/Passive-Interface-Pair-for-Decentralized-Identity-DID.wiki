@@ -1,4 +1,4 @@
-![](https://nfold.net/wp-content/uploads/2021/09/C32DDDC3-A9EB-49C0-8E09-E267A3919B1C.png)
+![Title Page](https://nfold.net/wp-content/uploads/2021/09/1A858C59-F69E-414D-A931-596032847D45.jpeg)
 
 _This project was initiated for Project Catalyst, an incubator of sorts, for the Cardano Blockchain project began by mathematician and co-founder of Ethereum Blockchain, Charles Hoskinson. It was submitted as a proposal for Fund 6, in August 2021. It is currently (today is 9/9/2021) in the assessment phase, but will enter the voting phase in a couple weeks. Please consider learning more about the Cardano blockchain. It is much more than just about finance. It is about creating a new economy and governance structure, by the people, for the people._
 
@@ -15,13 +15,18 @@ It is available in remote or rural areas, where there may be little or no intern
 
 The Passive Interface in this iteration, can be defined as a tactile physical object that contains no active electronic circuitry to function. It can be worn or held, and is in possession of the User. It does not require the use of a cell phone or other networked connection.
 
-![Passive Interface Place Holder and Mammoth Hut](https://nfold.net/wp-content/uploads/2021/09/A3B3B12B-212F-40AA-B39D-890DEF0A7C43.jpeg)
-
 For those familiar with blockchain, it is in a sense like a hardware wallet, which stores information needed to perform transactions. Only it is not an active device. It can not be altered through environmental changes. It has no batteries. It is not useful for the perpetrator if stolen. There is no seed phrase. It only has purpose for the owner of it—the physical human being, and it fits within their cultural system of reference—It is not meaningless to those who created and possess it. It is not designed to be disposable. It is like a fossil. Over time, its meaning has persistence.
 
 If on blockchain transactions are immutable, (have an indelible persistence):
 
 **An Object, such as a Passive Interface becomes a parallel trace of immutable history.**
+
+![Immutable](https://nfold.net/wp-content/uploads/2021/09/92BCE1E1-2D84-4F8E-820D-1B22C7EC65C0.png)
+
+Description of Images: LT: Young Native Americans at Standing Rock, during 2016,unarmed, running to protect their sacred burial grounds which were being disrespected by armed security forces. RT: In contrast, Washington State legislation passed law just prior to COVID, to turn human remains into garden mulch, destroying any neutral non-language based history of the deceased or their ancestors. 
+
+
+
 
 **The Reader**
 
@@ -31,8 +36,11 @@ These two components, work together, to validate a user, and then provide access
 
 The Passive Interface/DNA validation pair provides a safe and secure DID which minimizes the exploitation of online ID validation schemes which can be used for other surveillance interests and violation of privacy, which is of great concern to indigenous communities and is becoming of increasing concern for the broader population, (see image below by U.S. designers working on facial recognition surveillance defense methods). These online biometric methods are often seen as prohibitive when considering engaging on blockchain.
 
-![Surveillance defense, designed by artists in US.](https://nfold.net/wp-content/uploads/2021/09/CD0753A1-9B87-4B92-A39A-83F79DB3B02F.jpeg)
+![Biometric Pair](https://nfold.net/wp-content/uploads/2021/09/045471B6-F212-404D-A6A9-0B154F46B122.png)
 
-White Paper, describing the project:
+Description of Images: LT: 1933 painting by German Artist describing facial recognition concepts. RT: Recent US Designers efforts to explore defenses against facial recognition technologies. 
+
+
+**White Paper, describing the project:**
 
 [White Paper: **Trusting the Trustless:** Extending Sovereignty through a Passive Interface.](https://documentcloud.adobe.com/link/track?uri=urn:aaid:scds:US:39942eba-7d5d-4825-9c94-e226b6c086f6)
