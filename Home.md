@@ -1,6 +1,9 @@
-![Title Page](https://nfold.net/wp-content/uploads/2021/09/1A858C59-F69E-414D-A931-596032847D45.jpeg)
+![Title Page](https://nfold.net/wp-content/uploads/2021/09/1A858C59-F69E-414D-A931-596032847D45.jpeg)  
+_Description of Images above: Left: Passive Interface Prototype/Placeholder. Right: Artist Pavel Tchelitchew, b. 1898 Russia,  
+Oil Painting from series which describes facial recognition systems, in 1934_
 
-_This project was initiated for Project Catalyst, an incubator of sorts, for the Cardano Blockchain project began by mathematician and co-founder of Ethereum Blockchain, Charles Hoskinson. It was submitted as a proposal for Fund 6, in August 2021. It is currently (today is 9/9/2021) in the assessment phase, but will enter the voting phase in a couple weeks. Please consider learning more about the Cardano blockchain. It is much more than just about finance. It is about creating a new economy and governance structure, by the people, for the people._
+**Note:** This project was initiated for Project Catalyst, an incubator of sorts, for the Cardano Blockchain project began by mathematician and co-founder of Ethereum Blockchain, Charles Hoskinson. It was submitted as a proposal for Fund 6, in August 2021. It is currently (today is 9/9/2021) in the assessment phase, but will enter the voting phase in a couple weeks. Please consider learning more about the Cardano blockchain. It is much more than just about finance. It is about creating a new economy and governance structure, by the people, for the people.  
+
 
 **Link to my project on ideascale** 
 You will need to sign up or sign in to Ideascale to view it:
@@ -31,7 +34,7 @@ If on blockchain transactions are immutable, (have an indelible persistence):
 
 ![Immutable](https://nfold.net/wp-content/uploads/2021/09/92BCE1E1-2D84-4F8E-820D-1B22C7EC65C0.png)
 
-_Description of Images: LT: Young Native Americans at Standing Rock, during 2016,unarmed, running to protect their sacred burial grounds which were being disrespected by armed security forces. RT: In contrast, Washington State legislation passed law just prior to COVID, to turn human remains into garden mulch, destroying any neutral non-language based history of the deceased or their ancestors._
+_Description of Images: Left: Young Native Americans at Standing Rock, during 2016,unarmed, running to protect their sacred burial grounds which were being disrespected by armed security forces. Right: In contrast, Washington State legislation passed law just prior to COVID, to turn human remains into garden mulch, destroying any neutral non-language based history of the deceased or their ancestors._
 
 
 
@@ -46,4 +49,4 @@ The Passive Interface/DNA validation pair provides a safe and secure DID which m
 
 ![Biometric Pair](https://nfold.net/wp-content/uploads/2021/09/B93CC88C-9771-4007-822F-2762D69542C7.png)
 
-_Description of Images: LT: 1933 painting by German Artist describing facial recognition concepts. RT: Recent US Designers efforts to explore defenses against facial recognition technologies._ 
+_Description of Images: Left: Artist Pavel Tchelitchew, b. 1898 Russia, Oil Painting from series which describes facial recognition systems, in 1934 Right: Recent US Designers efforts to explore defenses against facial recognition technologies._ 
