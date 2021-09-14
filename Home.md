@@ -1,8 +1,5 @@
 ![Title Page](https://nfold.net/wp-content/uploads/2021/09/1A858C59-F69E-414D-A931-596032847D45.jpeg)  
-_Description of Images above: Left: Passive Interface Prototype/Placeholder. Right: Artist Pavel Tchelitchew, b. 1898 Russia,  
-Oil Painting from series which describes facial recognition systems, in 1934_
-
-**Note:** This project was initiated for Project Catalyst, an incubator of sorts, for the Cardano Blockchain project began by mathematician and co-founder of Ethereum Blockchain, Charles Hoskinson. It was submitted as a proposal for Fund 6, in August 2021. It is currently (today is 9/9/2021) in the assessment phase, but will enter the voting phase in a couple weeks. Please consider learning more about the Cardano blockchain. It is much more than just about finance. It is about creating a new economy and governance structure, by the people, for the people.  
+_Description of Images above: Left: Passive Interface Prototype/Placeholder. Right: Artist Pavel Tchelitchew, b. 1898 Russia. Oil Painting from series which describes facial recognition systems, in 1934_
 
 
 **Link to my project on ideascale** 
