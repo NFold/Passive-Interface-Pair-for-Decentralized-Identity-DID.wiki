@@ -10,7 +10,7 @@ You will need to sign up or sign in to Ideascale to view it:
 
 **White Paper describing the project:**
 
-[White Paper: **Trusting the Trustless:** Extending Sovereignty through a Passive Interface.](https://documentcloud.adobe.com/link/track?uri=urn:aaid:scds:US:39942eba-7d5d-4825-9c94-e226b6c086f6)
+[White Paper: **Trusting the Trustless:** Extending Sovereignty through a Passive Interface.](https://documentcloud.adobe.com/link/track?uri=urn:aaid:scds:US:5d6f5018-1d63-40d1-9b0b-b267716b27ee)
 
 
 ## A Paired Device: The Passive Interface and Reader 
