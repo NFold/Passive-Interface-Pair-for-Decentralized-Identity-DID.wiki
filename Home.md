@@ -6,7 +6,7 @@ Link to my project on ideascale. You will need to sign up or sign in to Ideascal
 [Fund 6 Proposal: A Passive Interface Pair for Decentralized Identity (DID).](https://cardano.ideascale.com/a/dtd/Passive-Interface-with-DNA-DID/369053-48088)
 
 
-**White Paper** describing the project:
+### White Paper** describing the project:
 
 [White Paper: **Trusting the Trustless:** Extending Sovereignty through a Passive Interface.](https://documentcloud.adobe.com/link/track?uri=urn:aaid:scds:US:39942eba-7d5d-4825-9c94-e226b6c086f6)
 
@@ -34,7 +34,7 @@ _Description of Images: LT: Young Native Americans at Standing Rock, during 2016
 
 
 
-### **The Reader** 
+### The Reader# 
 
 The **Passive Interface** is paired with a **Reader**, which uses a unique DNA validation method.
 
