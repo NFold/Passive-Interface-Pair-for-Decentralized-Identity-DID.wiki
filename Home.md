@@ -6,14 +6,18 @@ Link to my project on ideascale. You will need to sign up or sign in to Ideascal
 [Fund 6 Proposal: A Passive Interface Pair for Decentralized Identity (DID).](https://cardano.ideascale.com/a/dtd/Passive-Interface-with-DNA-DID/369053-48088)
 
 
+**White Paper** describing the project:
 
-**A Paired Device:** The Passive Interface and Reader
+[White Paper: **Trusting the Trustless:** Extending Sovereignty through a Passive Interface.](https://documentcloud.adobe.com/link/track?uri=urn:aaid:scds:US:39942eba-7d5d-4825-9c94-e226b6c086f6)
+
+
+## A Paired Device: The Passive Interface and Reader 
 
 The Passive Interface and Reader comprise a unique method to validate the identity of a sovereign individual, resulting in the creation of a DID, (Decentralized Identity). This DID, or proof of identity allows the individual to securely connect to the Cardano Blockchain and perform transactions. These transactions are of multiple types, including web3 transactions.
 
 It is available in remote or rural areas, where there may be little or no internet service. It is not intended to replace biometric DID solutions, but merely offers an alternative that may be useful as the user-base of Cardano expands. It also provides a basis for empirical research to consider what we may gain by shifting our focus away from legacy screen-based methods of interface.
 
-**The Passive Interface**
+### The Passive Interface 
 
 The Passive Interface in this iteration, can be defined as a tactile physical object that contains no active electronic circuitry to function. It can be worn or held, and is in possession of the User. It does not require the use of a cell phone or other networked connection.
 
@@ -21,16 +25,16 @@ For those familiar with blockchain, it is in a sense like a hardware wallet, whi
 
 If on blockchain transactions are immutable, (have an indelible persistence):
 
-**An Object, such as a Passive Interface becomes a parallel trace of immutable history.**
+### An Object, such as a Passive Interface becomes a parallel trace of immutable history.
 
 ![Immutable](https://nfold.net/wp-content/uploads/2021/09/92BCE1E1-2D84-4F8E-820D-1B22C7EC65C0.png)
 
-Description of Images: LT: Young Native Americans at Standing Rock, during 2016,unarmed, running to protect their sacred burial grounds which were being disrespected by armed security forces. RT: In contrast, Washington State legislation passed law just prior to COVID, to turn human remains into garden mulch, destroying any neutral non-language based history of the deceased or their ancestors. 
+_Description of Images: LT: Young Native Americans at Standing Rock, during 2016,unarmed, running to protect their sacred burial grounds which were being disrespected by armed security forces. RT: In contrast, Washington State legislation passed law just prior to COVID, to turn human remains into garden mulch, destroying any neutral non-language based history of the deceased or their ancestors._
 
 
 
 
-**The Reader**
+### **The Reader** 
 
 The **Passive Interface** is paired with a **Reader**, which uses a unique DNA validation method.
 
@@ -40,9 +44,4 @@ The Passive Interface/DNA validation pair provides a safe and secure DID which m
 
 ![Biometric Pair](https://nfold.net/wp-content/uploads/2021/09/045471B6-F212-404D-A6A9-0B154F46B122.png)
 
-Description of Images: LT: 1933 painting by German Artist describing facial recognition concepts. RT: Recent US Designers efforts to explore defenses against facial recognition technologies. 
-
-
-**White Paper, describing the project:**
-
-[White Paper: **Trusting the Trustless:** Extending Sovereignty through a Passive Interface.](https://documentcloud.adobe.com/link/track?uri=urn:aaid:scds:US:39942eba-7d5d-4825-9c94-e226b6c086f6)
+_Description of Images: LT: 1933 painting by German Artist describing facial recognition concepts. RT: Recent US Designers efforts to explore defenses against facial recognition technologies._ 
