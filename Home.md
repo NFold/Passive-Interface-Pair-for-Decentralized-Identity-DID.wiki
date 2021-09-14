@@ -44,6 +44,6 @@ These two components, work together, to validate a user, and then provide access
 
 The Passive Interface/DNA validation pair provides a safe and secure DID which minimizes the exploitation of online ID validation schemes which can be used for other surveillance interests and violation of privacy, which is of great concern to indigenous communities and is becoming of increasing concern for the broader population, (see image below by U.S. designers working on facial recognition surveillance defense methods). These online biometric methods are often seen as prohibitive when considering engaging on blockchain.
 
-![Biometric Pair](https://nfold.net/wp-content/uploads/2021/09/045471B6-F212-404D-A6A9-0B154F46B122.png)
+![Biometric Pair](https://nfold.net/wp-content/uploads/2021/09/B93CC88C-9771-4007-822F-2762D69542C7.png)
 
 _Description of Images: LT: 1933 painting by German Artist describing facial recognition concepts. RT: Recent US Designers efforts to explore defenses against facial recognition technologies._ 
