@@ -1,7 +1,8 @@
 ## **Palindrome—the book**
 Planting, programming, Africa, fields of Data & fields of seed. Exchanging forms—-and the resulting meaning. 
 ![header—chapter 6](https://nfold.net/wp-content/uploads/2021/09/FEDC6C3E-833B-4899-AF3A-67BDC2F97AE9.jpeg)
-Link to Page 4
+[link to page 4](https://github.com/NFold/Passive-Interface-Pair-for-Decentralized-Identity-DID/wiki/Palindrome-Book)
+
 
 
 ## **Notes on Internet of Things (IOT)** related to this project. 
