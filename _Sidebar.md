@@ -1,3 +1,9 @@
+## **Proposal Alignment with Challenge**
+![image of Comment from community ](https://nfold.net/wp-content/uploads/2021/09/934D9F6B-6F2C-4F82-87C9-A44204460990-e1632359471257.jpeg)
+[Community Commentary ](https://github.com/NFold/Passive-Interface-Pair-for-Decentralized-Identity-DID/wiki/Alignment-with-Challenge-Category)
+
+
+
 ## **Palindrome—the book**
 Planting, programming, Africa, fields of Data & fields of seed. Exchanging forms—-and the resulting meaning. 
 ![header—chapter 6](https://nfold.net/wp-content/uploads/2021/09/FEDC6C3E-833B-4899-AF3A-67BDC2F97AE9.jpeg)
