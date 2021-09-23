@@ -1,0 +1,2 @@
+A Catalyst Swarm and Project Catalyst Community member gave his opinion today regarding the alignment of this proposal to the Challenge Category under which it appeared. 
+![Alignment with Challenge](https://nfold.net/wp-content/uploads/2021/09/934D9F6B-6F2C-4F82-87C9-A44204460990-e1632359471257.jpeg)
