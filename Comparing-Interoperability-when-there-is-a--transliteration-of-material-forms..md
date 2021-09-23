@@ -8,13 +8,13 @@ I wanted to include some of my response here. As it speaks to the core of how pr
 
 I wanted to provide a couple links related to our conversation related to your observations/articulation of my project, which I appreciated very much. 
 
-You mentioned Lamda Calculus, and I mentioned:
+You mentioned Lambda Calculus, and I mentioned:
 
 **Laws of Form**:
 
 [Laws of for Wikipedia Page](https://en.wikipedia.org/wiki/Laws_of_Form)
 
-I did study on **Laws of Form**, as an undergraduate. And still have the text which is out of print. It has some similarities with Lamda Calculus—-it seems. Laws of Form focuses more on mathematics/philosophy crossovers. It allows for grey areas. And I wonder if this kind of structure might be useful in creating the grey-areas which were brought up in the earlier discussion on Haskell-based reputation systems? I would need to revisit it to explain more clearly. 
+I did study on **Laws of Form**, as an undergraduate. And still have the text which is out of print. It has some similarities with Lambda Calculus—-it seems. Laws of Form focuses more on mathematics/philosophy crossovers. It allows for grey areas. And I wonder if this kind of structure might be useful in creating the grey-areas which were brought up in the earlier discussion on Haskell-based reputation systems? I would need to revisit it to explain more clearly. 
 
 Also, I wanted to add that I have worked with material scientists on developing novel transducers, which came from a “questioning” ideation, similar to my current project. I have a long history in integrating materials with machines and machine language. 
 
