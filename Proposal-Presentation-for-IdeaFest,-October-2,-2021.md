@@ -1,0 +1,3 @@
+A video created by the proposer for IdeaFest. In this video the Proposer spoke about thoughts shared by mathematician Benoit Mandelbrot, and artist Marcel Duchamp. She introduced Mandelbrot’s concept of “roughness”, which was the basis for his development of a fractal geometry. This was presented in the context of the the “circle” versus the “spiral”. The Proposer offered these comparisons so that we might consider how creating a space to explore questioning methods along side the trajectory of pragmatic development might ultimately create more growth for us all. 
+
+Here is a [Link to the video](https://youtu.be/9Ucf7g6QIbc).
