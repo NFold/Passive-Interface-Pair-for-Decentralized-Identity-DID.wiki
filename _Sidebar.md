@@ -5,7 +5,7 @@
 ## **Mandelbrot’s idea of “Roughness”, the circle and the spiral.**
 ![The Circle and the Spriral](https://nfold.net/wp-content/uploads/2021/10/D0AC85B8-10F1-4592-8067-4AD96743FFD2.jpeg)
 Video regarding this proposal, presented at Catalyst Swarm IdeaFest, 10/2/2021.
-[Link to Page](https://github.com/NFold/Passive-Interface-Pair-for-Decentralized-Identity-DID/wiki/Proposal-Presentation-for-IdeaFest,-October-2,-2021)
+[Link to Page 7](https://github.com/NFold/Passive-Interface-Pair-for-Decentralized-Identity-DID/wiki/Proposal-Presentation-for-IdeaFest,-October-2,-2021)
 
 ## **Turing Machines, Lambda Calculus and Immutability**
 Project Catalyst After TownHall Session excerpt hosted by Proposer. 
