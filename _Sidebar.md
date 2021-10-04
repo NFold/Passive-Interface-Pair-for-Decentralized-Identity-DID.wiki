@@ -1,3 +1,6 @@
+## **Discussion on Inter-face, Governance, and Human Being.**
+![Image of James Tunney](https://nfold.net/wp-content/uploads/2021/10/700A9657-D1BA-495A-8EE4-9E0771AF43EB.jpeg)
+
 ## **Mandelbrot’s idea of “Roughness”, the circle and the spiral.**
 ![The Circle and the Spriral](https://nfold.net/wp-content/uploads/2021/10/D0AC85B8-10F1-4592-8067-4AD96743FFD2.jpeg)
 Video regarding this proposal, presented at Catalyst Swarm IdeaFest, 10/2/2021.
