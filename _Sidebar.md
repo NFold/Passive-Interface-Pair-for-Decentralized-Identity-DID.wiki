@@ -1,5 +1,6 @@
 ## **Discussion on Inter-face, Governance, and Human Being.**
 ![Image of James Tunney](https://nfold.net/wp-content/uploads/2021/10/700A9657-D1BA-495A-8EE4-9E0771AF43EB.jpeg)
+[Link to Page 8](https://github.com/NFold/Passive-Interface-Pair-for-Decentralized-Identity-DID/wiki/Discussion:-On-Inter%E2%80%94face,-Governance,-Human-Being)
 
 ## **Mandelbrot’s idea of “Roughness”, the circle and the spiral.**
 ![The Circle and the Spriral](https://nfold.net/wp-content/uploads/2021/10/D0AC85B8-10F1-4592-8067-4AD96743FFD2.jpeg)
