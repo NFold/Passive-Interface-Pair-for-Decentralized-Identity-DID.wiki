@@ -12,7 +12,7 @@ You mentioned Lambda Calculus, and I mentioned:
 
 **Laws of Form**:
 
-[Laws of for Wikipedia Page](https://en.wikipedia.org/wiki/Laws_of_Form)
+[Laws of Form Wikipedia Page](https://en.wikipedia.org/wiki/Laws_of_Form)
 
 I did study on **Laws of Form**, as an undergraduate. And still have the text which is out of print. It has some similarities with Lambda Calculus—-it seems. Laws of Form focuses more on mathematics/philosophy crossovers. It allows for grey areas. And I wonder if this kind of structure might be useful in creating the grey-areas which were brought up in the earlier discussion on Haskell-based reputation systems? I would need to revisit it to explain more clearly. 
 
