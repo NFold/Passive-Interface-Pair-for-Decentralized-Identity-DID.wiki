@@ -9,4 +9,4 @@ Here is a [Link to the video](https://youtu.be/9Ucf7g6QIbc).
 
 I wanted to share a link of images from Mandelbrot’s book, referenced above, which informed my video shared during IdeaFest. What I discussed in the video may have been opaque to some, so hopefully these images will make it less so, especially if your background involves mathematics and financial modeling or analytics. In the models provided in this directory, notice the element of time, within the models. Also notice how Mandelbrot allows for unknown or random input (messy human insights or behavior), as a factor in the model. 
 
-[Here is a ** link to the images in Mandelbrot’s book. ** ](https://drive.google.com/drive/folders/1-6vTKNrPpgYd9SQGV2quEobIhmiQxSKs)
+[Here is a link to the images in Mandelbrot’s book.](https://drive.google.com/drive/folders/1-6vTKNrPpgYd9SQGV2quEobIhmiQxSKs)
