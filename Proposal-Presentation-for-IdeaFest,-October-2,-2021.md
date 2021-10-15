@@ -2,9 +2,8 @@ A video created by the proposer for IdeaFest. In this video the Proposer spoke a
 
 Benoit Mandelbrot’s words referenced in the video can be found in his book, “(mis)behaving Markets”. You can find these references on pp 125, and 151-152.
 
-Here is a [Link to the video](https://youtu.be/9Ucf7g6QIbc).
 
-There is also a [ revised version of the video here.](https://youtu.be/n_Q952pDV0k)
+This is a [ revised version of the video here.](https://youtu.be/n_Q952pDV0k)
 
 ## **Addendum:**
 10/8/2021
