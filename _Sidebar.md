@@ -1,3 +1,6 @@
+## **Reply to questions pertaining to Identity Solution (DID) and DNA Validation.
+[Link to my reply](https://github.com/NFold/Passive-Interface-Pair-for-Decentralized-Identity-DID/wiki/Regarding-Identity-Solutions-(DID)-and-DNA-Validation)
+
 ## **Discussion on Inter-face, Governance, and Human Being.**
 ![Image of James Tunney](https://nfold.net/wp-content/uploads/2021/10/700A9657-D1BA-495A-8EE4-9E0771AF43EB.jpeg)
 [Link to Page 8](https://github.com/NFold/Passive-Interface-Pair-for-Decentralized-Identity-DID/wiki/Discussion:-On-Inter%E2%80%94face,-Governance,-Human-Being)
