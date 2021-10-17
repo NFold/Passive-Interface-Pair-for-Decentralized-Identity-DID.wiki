@@ -1,4 +1,4 @@
-## **Reply to questions pertaining to Identity Solution (DID) and DNA Validation.
+## **Reply to questions pertaining to Identity Solution (DID) and DNA Validation**
 [Link to my reply](https://github.com/NFold/Passive-Interface-Pair-for-Decentralized-Identity-DID/wiki/Regarding-Identity-Solutions-(DID)-and-DNA-Validation)
 
 ## **Discussion on Inter-face, Governance, and Human Being.**
