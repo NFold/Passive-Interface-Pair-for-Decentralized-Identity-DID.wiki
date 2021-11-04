@@ -1,0 +1,3 @@
+Yesterday someone (Tom) said that my description of a passive interface reminded him of the top in the film **Inception**. 
+I think he is correct. It is a passive interface. Enables the human to interact with the simulated/synthetic world. Tactile information moves him between knowing the difference between the real and the synthetic. This is a good example of a use case for a passive interface.
+![Top from the film Inception. ](https://nfold.net/wp-content/uploads/2021/11/4FBD0E88-F63E-488B-A6C0-7654BC6956AB.jpeg)
